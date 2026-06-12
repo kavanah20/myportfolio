@@ -7,8 +7,9 @@ import { ThemeProvider } from "@/components/themeprovider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Your Name | Portfolio",
-  description: "Personal portfolio showcasing my projects and skills",
+  title: "Kavana H | Frontend Developer",
+  description:
+    "Portfolio of Kavana H — Frontend Developer specializing in React, Next.js, and Tailwind CSS.",
 };
 
 export default function RootLayout({

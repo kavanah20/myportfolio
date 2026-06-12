@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <rect width="180" height="180" rx="32" fill="#0a0a0a"/>
+  <text
+    x="90"
+    y="112"
+    text-anchor="middle"
+    fill="#22d3ee"
+    font-family="system-ui, -apple-system, sans-serif"
+    font-size="72"
+    font-weight="700"
+    letter-spacing="-2"
+  >KH</text>
+</svg>
