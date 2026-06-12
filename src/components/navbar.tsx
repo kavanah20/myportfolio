@@ -43,15 +43,7 @@ export default function Navbar() {
 
   return (
     <nav className="sticky top-0 z-50 shrink-0 border-b border-white/[0.06] bg-[#040404]/95 backdrop-blur-md">
-      <div className="mx-auto flex h-16 w-full max-w-[1600px] items-center justify-between px-6 sm:px-10 lg:px-16 xl:px-24">
-        <Link
-          href="/#home"
-          className="text-sm font-semibold tracking-[0.15em] text-cyan-400 md:hidden"
-          onClick={() => setMenuOpen(false)}
-        >
-          KH
-        </Link>
-
+      <div className="mx-auto flex h-16 w-full max-w-[1600px] items-center justify-end px-6 sm:px-10 lg:px-16 xl:px-24">
         <ul className="hidden items-center gap-8 md:flex sm:gap-10 lg:gap-12">
           {navLinks.map(({ href, label, hash }) => {
             const isHome = pathname === "/";
