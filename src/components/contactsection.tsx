@@ -78,7 +78,7 @@ export default function ContactSection() {
           <div className="mt-8 space-y-5 text-cyan-100/80">
             <div className="flex items-center gap-3 text-cyan-200/90">
               <MapPin size={18} className="shrink-0 text-cyan-400" />
-              <span>Hosur, Tamil Nadu</span>
+              <span>Banglaore, Karnataka</span>
             </div>
 
             <div className="flex items-center gap-3 text-cyan-200/90">
